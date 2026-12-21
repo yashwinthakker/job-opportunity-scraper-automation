@@ -65,7 +65,9 @@ sources himself.
 ## Non-goals
 
 - Applying, filling forms, messaging recruiters, or tailoring CVs. (Could come later; not now.)
-- Logging in anywhere as him: no LinkedIn, FT, Sifted or PitchBook sign-in. LinkedIn bans
+- Logging in anywhere as him: no LinkedIn, FT, Sifted, PitchBook or LBS 12twenty sign-in.
+  12twenty sits behind LBS single sign-on, likely with two-factor approval, which an unattended
+  run cannot complete, and school career portals usually restrict automated access. LinkedIn bans
   scraped accounts; FT and Sifted flag unusual logins; PitchBook (likely via LBS) forbids automated
   access and abuse could suspend the school's account. Their content reaches the scan only through
   the alert emails and newsletters he subscribes to.
@@ -129,7 +131,8 @@ He picked A.
 3. Read Gmail messages received since the last run from: LinkedIn job alerts, other job-board
    alerts (Indeed, eFinancialCareers, iimjobs, Bayt, GulfTalent, Naukrigulf, Welcome to the Jungle,
    Wellfound, Jack & Jill), and news (myFT digest, FT Due Diligence, Sifted newsletters, PitchBook
-   saved-search alerts).
+   saved-search alerts), and LBS Career Centre (12twenty) job-posting notification emails,
+   forwarded from his LBS mailbox to Gmail if 12twenty can only send to the LBS address.
 4. Read free news feeds for regions the newsletters don't cover (e.g. Entrackr, Inc42 for India;
    MAGNiTT/Wamda/Zawya for the Gulf) — exact list left to the builder.
 5. Normalise every job to one shape; drop jobs already seen (repo state) or already in the Sheet.
@@ -165,7 +168,8 @@ SOURCES: 84 companies checked, 3 failed (Bain: page changed; …); 12 alert emai
 - Approve the new cloud environment and its network access (approval card).
 - Set up alerts to his Gmail (checklist provided): LinkedIn job alerts for each title × geography,
   eFinancialCareers, iimjobs, Bayt/GulfTalent, Indeed; myFT topics + daily digest, FT Due Diligence,
-  Sifted newsletters, PitchBook saved-search alerts.
+  Sifted newsletters, PitchBook saved-search alerts, 12twenty job-posting notifications (plus an
+  Outlook rule forwarding them from his LBS mailbox to Gmail if needed).
 - Prune the seeded company list in the Sheet.
 
 ## Calls made by Claude (he can override)

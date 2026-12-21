@@ -1,7 +1,7 @@
 # Job Scan — design
 
 Date: 2026-12-21
-Status: draft, all open questions answered, awaiting approval
+Status: approved 2026-12-21
 
 ## Intent
 

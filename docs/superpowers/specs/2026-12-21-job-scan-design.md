@@ -46,8 +46,9 @@ sources himself.
 - Start date: keep everything. Do not filter out roles that want someone immediately.
 - Geography: London (UK), India (any city, mainly Mumbai, Bengaluru, Delhi NCR), Dubai and the
   UAE (Abu Dhabi included).
-- Both CVs are the source of truth for fit; they live in the repo (see Storage) and the run reads
-  them.
+- Both CVs are the source of truth for fit. They live in his Google Drive, not the repo (the repo
+  is public and the CVs carry his phone number and email); the run reads them through the Google
+  Drive connector.
 
 ## Goals
 
@@ -103,8 +104,9 @@ He picked A.
 
 ### Pieces
 
-1. **GitHub repo `job-scan`** (private, his account). Holds the fetch script, the two CVs, the
-   profile/prompt the run follows, run state (seen jobs), and this design.
+1. **GitHub repo `yashwinthakker/job-opportunity-scraper-automation`** (public, his choice).
+   Holds the fetch script, the profile/prompt the run follows, run state (seen jobs), and this
+   design. Never the CVs, contact details or anything secret.
 2. **Google Sheet "Job Scan"** (created by Claude through the Google Drive connector so it can
    be read reliably). Tabs:
    - `Companies`: name, careers URL, track (operator / investing / both), geography, priority,

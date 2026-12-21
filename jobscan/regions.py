@@ -1,0 +1,33 @@
+import re
+
+_UNKNOWN_WORDS = ("remote", "multiple locations", "various", "hybrid")
+_INDIA_PLACES = ("india", "mumbai", "bengaluru", "bangalore", "delhi", "gurgaon", "gurugram",
+                 "noida", "hyderabad", "pune", "chennai", "kolkata", "ahmedabad")
+_UAE_PLACES = ("dubai", "abu dhabi", "uae", "united arab emirates", "sharjah")
+
+
+def _first(text: str, words) -> int | None:
+    positions = [m.start() for w in words for m in [re.search(rf"\b{re.escape(w)}\b", text)] if m]
+    return min(positions) if positions else None
+
+
+def classify_region(location: str) -> str | None:
+    """Return "London", "India", "UAE", "Unknown" (no usable place), or None (outside scope)."""
+    text = (location or "").lower().strip()
+    if not re.search(r"[a-z]", text):
+        return "Unknown"
+    candidates = {}
+    london = _first(text, ("london",))
+    if london is None and re.search(r"\bremote\b", text):
+        london = _first(text, ("uk", "united kingdom"))
+    if london is not None:
+        candidates["London"] = london
+    for region, words in (("India", _INDIA_PLACES), ("UAE", _UAE_PLACES)):
+        pos = _first(text, words)
+        if pos is not None:
+            candidates[region] = pos
+    if candidates:
+        return min(candidates, key=candidates.get)
+    if _first(text, _UNKNOWN_WORDS) is not None:
+        return "Unknown"
+    return None

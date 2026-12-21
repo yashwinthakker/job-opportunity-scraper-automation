@@ -1,0 +1,7 @@
+run/
+build/
+__pycache__/
+.pytest_cache/
+*.xlsx
+.env
+.superpowers/

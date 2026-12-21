@@ -28,6 +28,6 @@ def classify_region(location: str) -> str | None:
             candidates[region] = pos
     if candidates:
         return min(candidates, key=candidates.get)
-    if _first(text, _UNKNOWN_WORDS) is not None:
+    if _first(text, _UNKNOWN_WORDS) is not None or re.search(r"\b\d+\s+locations?\b", text):
         return "Unknown"
     return None

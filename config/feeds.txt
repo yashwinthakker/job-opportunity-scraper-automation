@@ -1,0 +1,8 @@
+# <source name>|<feed url> — one per line. Task 10 checks each live; dead ones are commented out.
+Sifted|https://sifted.eu/feed
+Entrackr|https://entrackr.com/feed
+Inc42|https://inc42.com/feed/
+YourStory|https://yourstory.com/feed
+Wamda|https://www.wamda.com/feed
+Zawya|https://www.zawya.com/en/rss
+City AM|https://www.cityam.com/feed/

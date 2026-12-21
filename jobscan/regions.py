@@ -1,6 +1,10 @@
 import re
 
-_UNKNOWN_WORDS = ("remote", "multiple locations", "various", "hybrid")
+_UNKNOWN_WORDS = ("remote", "multiple locations", "multiple", "various", "hybrid")
+_UK_WORDS = ("uk", "united kingdom", "england", "great britain")
+_UK_OTHER_CITIES = ("manchester", "edinburgh", "glasgow", "birmingham", "leeds", "bristol", "cardiff",
+                    "belfast", "cambridge", "oxford", "reading", "newcastle", "liverpool", "nottingham",
+                    "sheffield", "brighton", "aberdeen", "milton keynes", "southampton", "york")
 _INDIA_PLACES = ("india", "mumbai", "bengaluru", "bangalore", "delhi", "gurgaon", "gurugram",
                  "noida", "hyderabad", "pune", "chennai", "kolkata", "ahmedabad")
 _UAE_PLACES = ("dubai", "abu dhabi", "uae", "united arab emirates", "sharjah")
@@ -28,6 +32,8 @@ def classify_region(location: str) -> str | None:
             candidates[region] = pos
     if candidates:
         return min(candidates, key=candidates.get)
+    if _first(text, _UK_WORDS) is not None and _first(text, _UK_OTHER_CITIES) is None:
+        return "Unknown"  # UK with no city named: often a London role, so let the judge decide
     if _first(text, _UNKNOWN_WORDS) is not None or re.search(r"\b\d+\s+locations?\b", text):
         return "Unknown"
     return None

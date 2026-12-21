@@ -1,3 +1,4 @@
+import csv
 from datetime import date
 from pathlib import Path
 
@@ -22,9 +23,12 @@ def test_seed_roundtrip(tmp_path):
     assert wb.sheetnames == ["Companies", "Roles & keywords", "Never show me", "Jobs found"]
     assert [c.value for c in wb["Jobs found"][1]] == JOBS_HEADERS and wb["Jobs found"].max_row == 1
     cfg = parse_sheet_export(out)
-    assert len(cfg.companies) == 3 and "Chief of Staff" in cfg.roles and cfg.never == []
-    assert cfg.companies[0].careers_url == "https://boards.greenhouse.io/placeholder"
-    assert cfg.companies[0].priority == 2 and cfg.companies[0].active
+    with open(SEED / "companies.csv", newline="") as f:
+        active = [r for r in csv.DictReader(f) if r["active"] == "Y"]
+    assert len(cfg.companies) == len(active) >= 80
+    assert "Chief of Staff" in cfg.roles and cfg.never == []
+    assert cfg.companies[0].careers_url == active[0]["careers_url"]
+    assert cfg.companies[0].priority == int(active[0]["priority"]) and cfg.companies[0].active
 
 
 def test_parse_reads_by_header_and_known_jobs(tmp_path):

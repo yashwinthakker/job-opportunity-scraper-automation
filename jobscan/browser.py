@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import json
 import os
+import re
 import subprocess
 from pathlib import Path
 
@@ -12,6 +13,16 @@ EXTRACT_JS = (
     "links: [...document.querySelectorAll('a[href]')]"
     ".map(a => [a.innerText.trim().slice(0, 120), a.href]).filter(l => l[0]).slice(0, 600)})"
 )
+
+
+_WALL = re.compile(r"performing security verification|quick security check|access denied|"
+                   r"failed to verify your browser|requested url was rejected|http error 429|"
+                   r"verify you are human|attention required", re.I)
+WALL_MAX_CHARS = 1500  # a real careers page is longer than a security check page
+
+
+def _is_wall(text: str) -> bool:
+    return len(text) < WALL_MAX_CHARS and bool(_WALL.search(text))
 
 
 class CaptureError(Exception):
@@ -59,6 +70,8 @@ def capture_page(company: str, url: str, out_path: Path, run=subprocess.run) -> 
             data = _decode(step("eval", EXTRACT_JS))
         except (ValueError, json.JSONDecodeError) as e:
             raise CaptureError(company, "unreadable page output") from e
+        if _is_wall(data.get("text", "")):
+            raise CaptureError(company, "site blocks automated visits (security check)")
         Path(out_path).parent.mkdir(parents=True, exist_ok=True)
         Path(out_path).write_text(json.dumps(
             {"company": company, "url": url, "text": data.get("text", ""), "links": data.get("links", [])},

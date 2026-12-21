@@ -1,4 +1,103 @@
 name,careers_url,track,geography,priority,active
-Placeholder Greenhouse Co,https://boards.greenhouse.io/placeholder,operator,London,2,Y
-Placeholder Lever Co,https://jobs.lever.co/placeholder,investing,India,2,Y
-Placeholder Browser Co,https://example.com/careers,both,UAE,3,Y
+McKinsey & Company,https://www.mckinsey.com/careers/search-jobs,operator,London; India; UAE,1,N
+Boston Consulting Group,https://careers.bcg.com/global/en/search-results,operator,London; India; UAE,1,Y
+Bain & Company,https://www.bain.com/careers/find-a-role/,operator,London; India; UAE,1,Y
+Kearney,https://kearney.wd504.myworkdayjobs.com/external,operator,London; India; UAE,2,Y
+Oliver Wyman,https://careers.marshmclennan.com/global/en/oliver-wyman,operator,London; India; UAE,2,Y
+Roland Berger,https://www.rolandberger.com/en/Join/,operator,London; UAE,2,Y
+L.E.K. Consulting,https://www.lek.com/careers,operator,London; India,2,Y
+OC&C Strategy Consultants,https://www.occstrategy.com/en/careers,operator,London; India,3,Y
+Balderton Capital,https://careers.balderton.com/jobs,investing,London,1,Y
+Atomico,https://atomico.com/careers,investing,London,1,N
+Index Ventures,https://www.indexventures.com/startup-jobs/,investing,London,1,Y
+Accel,https://jobs.accel.com/,investing,London; India,1,N
+LocalGlobe,https://jobs.phoenixcourt.vc,investing,London,2,Y
+Notion Capital,https://jobs.notioncapital.com/jobs,investing,London,2,Y
+Seedcamp,https://seedcamp.com/talent/,investing,London,2,Y
+Octopus Ventures,https://octopusgroup.com/careers/listings/?search=&department=octopus-ventures,investing,London,2,Y
+Project A Ventures,https://www.project-a.com/careers,investing,London,2,Y
+Creandum,https://careers.creandum.com/jobs,investing,London,3,N
+Cinven,https://cinven.pinpointhq.com/,investing,London,2,Y
+Apax Partners,https://www.apax.com/people/careers/,investing,London; India,2,Y
+EQT,https://eqtgroup.com/about/careers,investing,London,2,Y
+Bridgepoint,https://www.bridgepointgroup.com/careers,investing,London,2,N
+General Atlantic,https://boards.greenhouse.io/generalatlantic,investing,London; India; UAE,1,Y
+TA Associates,https://www.ta.com/careers/,investing,London; India,2,Y
+Blackstone,https://www.blackstone.com/careers/,investing,London; India; UAE,1,N
+KKR,https://www.kkr.com/careers,investing,London; India; UAE,1,Y
+Carlyle,https://www.carlyle.com/careers,investing,London; India; UAE,2,Y
+Warburg Pincus,https://warburgpincus.com/careers/,investing,London; India,2,N
+Davidson Kempner,https://job-boards.greenhouse.io/1456754456yhgbhfg,investing,London,1,Y
+Millennium,https://www.mlp.com/careers/,investing,London; India; UAE,2,Y
+Point72,https://boards.greenhouse.io/point72,investing,London,2,Y
+Man Group,https://boards.greenhouse.io/mangroup,investing,London,2,Y
+Brevan Howard,https://www.brevanhoward.com/careers/,investing,London; UAE,2,Y
+Marshall Wace,https://www.mwam.com/join-us/,investing,London,2,Y
+Schroders,https://www.schroders.com/en/global/individual/careers/,investing,London; India,3,N
+BlackRock,https://careers.blackrock.com/,investing,London; India; UAE,2,Y
+LSEG,https://www.lseg.com/en/careers,operator,London; India,3,Y
+Monzo,https://boards.greenhouse.io/monzo,operator,London,1,Y
+Revolut,https://www.revolut.com/careers/,operator,London; India; UAE,1,N
+Wise,https://wise.jobs/,operator,London; India,1,Y
+Checkout.com,https://jobs.ashbyhq.com/checkout.com,operator,London; India; UAE,1,Y
+GoCardless,https://boards.greenhouse.io/gocardless,operator,London,2,Y
+Starling Bank,https://www.starlingbank.com/careers/,operator,London,2,Y
+Ramp,https://jobs.ashbyhq.com/ramp,operator,London,2,Y
+Cleo,https://web.meetcleo.com/careers,operator,London,2,N
+Synthesia,https://jobs.ashbyhq.com/synthesia,operator,London,2,Y
+ElevenLabs,https://jobs.ashbyhq.com/elevenlabs,operator,London,1,Y
+Wayve,https://jobs.ashbyhq.com/wayve,operator,London,2,Y
+Tide,https://boards.greenhouse.io/tide,operator,London; India,2,Y
+Zilch,https://jobs.ashbyhq.com/zilch,operator,London,3,Y
+PhysicsX,https://boards.greenhouse.io/physicsx,operator,London,3,Y
+TrueLayer,https://jobs.ashbyhq.com/truelayer,operator,London,2,Y
+Thought Machine,https://jobs.ashbyhq.com/thought-machine,operator,London; India,2,Y
+Marshmallow,https://jobs.ashbyhq.com/marshmallow,operator,London,3,Y
+Anthropic,https://boards.greenhouse.io/anthropic,operator,London; India,1,Y
+OpenAI,https://jobs.ashbyhq.com/openai,operator,London; India,1,Y
+Stripe,https://boards.greenhouse.io/stripe,operator,London; India; UAE,1,Y
+Plaid,https://jobs.ashbyhq.com/plaid,operator,London,3,Y
+Paddle,https://jobs.ashbyhq.com/paddle,operator,London,3,Y
+Airwallex,https://jobs.ashbyhq.com/airwallex,operator,London; UAE,3,Y
+Peak XV Partners,https://careers.peakxv.com/jobs,investing,India,1,Y
+Elevation Capital,https://elevationcapital.com/careers,investing,India,1,Y
+Chiratae Ventures,https://www.chiratae.com/careers,investing,India,3,Y
+Z47,https://z47.com/careers,investing,India,2,Y
+Kedaara Capital,https://jobs.lever.co/kedaara,investing,India,2,Y
+TPG,https://job-boards.greenhouse.io/tpgcareers,investing,India; London,2,Y
+Bain Capital,https://www.baincapital.com/careers,investing,India; London,2,Y
+Temasek,https://www.temasek.com.sg/en/careers,investing,India; London,2,N
+Premji Invest,https://premjiinvest.com/careers,investing,India,3,Y
+Zepto,https://www.zeptonow.com/careers,operator,India,1,N
+Razorpay,https://boards.greenhouse.io/razorpaysoftwareprivatelimited,operator,India,1,Y
+CRED,https://jobs.lever.co/cred,operator,India,1,Y
+Groww,https://boards.greenhouse.io/groww,operator,India,1,Y
+Meesho,https://jobs.lever.co/meesho,operator,India,2,Y
+PhonePe,https://www.phonepe.com/careers/,operator,India,1,Y
+Swiggy,https://careers.swiggy.com/,operator,India,2,Y
+Eternal (Zomato),https://www.eternal.com/careers,operator,India,2,Y
+Flipkart,https://www.flipkartcareers.com/,operator,India,2,Y
+Zerodha,https://zerodha.com/careers/,operator,India,3,Y
+Jar,https://www.myjar.app/careers,operator,India,3,Y
+Cars24,https://www.cars24.com/careers/,operator,India; UAE,3,Y
+Lenskart,https://careers.lenskart.com/,operator,India; UAE,3,Y
+Urban Company,https://careers.urbancompany.com/,operator,India; UAE,2,Y
+Ola Electric,https://olaelectric.com/careers,operator,India,3,Y
+PhysicsWallah,https://pwhr.darwinbox.in/ms/candidatev2/a62d7a6e288992/careers/home,operator,India,3,Y
+Dream11,https://www.dreamsports.group/careers/,operator,India,3,Y
+Reliance Industries,https://careers.ril.com/,operator,India,2,Y
+Tata Sons,https://www.tata.com/careers,operator,India,2,Y
+Aditya Birla Group,https://careers.adityabirla.com/,operator,India,2,Y
+Mahindra Group,https://www.mahindra.com/careers,operator,India,3,Y
+JSW Group,https://www.jsw.in/careers,operator,India,2,Y
+Mubadala,https://www.mubadala.com/en/careers,investing,UAE,1,Y
+ADIA,https://www.adia.ae/en/careers,investing,UAE,1,Y
+Investcorp,https://www.investcorp.com/careers/,investing,UAE; London; India,2,Y
+Global Ventures,https://www.global.vc/careers,investing,UAE,3,Y
+Careem,https://boards.greenhouse.io/careem,operator,UAE,1,Y
+Tabby,https://tabby.ai/en-AE/careers,operator,UAE,1,Y
+Kitopi,https://www.kitopi.com/careers,operator,UAE,3,Y
+Talabat,https://careers.talabat.com/,operator,UAE,2,Y
+Noon,https://careers.noon.com/,operator,UAE,2,N
+G42,https://www.g42.ai/careers,operator,UAE,2,Y
+Emirates NBD,https://www.emiratesnbd.com/en/careers,operator,UAE,3,Y

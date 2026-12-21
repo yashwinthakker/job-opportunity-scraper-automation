@@ -47,3 +47,25 @@ def test_capture_garbage_output_raises(tmp_path):
     run, _ = runner(eval_stdout="not json")
     with pytest.raises(CaptureError):
         capture_page("A", "https://x", tmp_path / "p.json", run=run)
+
+
+@pytest.mark.parametrize("wall", [
+    "web.meetcleo.com\nPerforming security verification\n\nThis website uses a security service",
+    "Just a quick security check",
+    "Access Denied\nYou don't have permission to access this server.",
+    "Failed to verify your browser\n\nCode 21\n\nVercel Security Checkpoint",
+    "The requested URL was rejected. Please consult with your administrator.",
+    "This page isn’t working\n\nHTTP ERROR 429\nReload",
+])
+def test_capture_reports_security_walls(tmp_path, wall):
+    run, _ = runner(eval_stdout=json.dumps(json.dumps({"text": wall, "links": []})))
+    with pytest.raises(CaptureError, match="blocks automated visits"):
+        capture_page("A", "https://x", tmp_path / "p.json", run=run)
+    assert not (tmp_path / "p.json").exists()
+
+
+def test_capture_long_page_mentioning_access_is_fine(tmp_path):
+    text = "Careers at Acme. Access denied roles? No. " + "Associate, London. " * 200
+    run, _ = runner(eval_stdout=json.dumps(json.dumps({"text": text, "links": [["Associate", "https://x/1"]]})))
+    capture_page("A", "https://x", tmp_path / "p.json", run=run)
+    assert (tmp_path / "p.json").exists()

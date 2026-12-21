@@ -19,7 +19,8 @@ Rules for the whole run:
 
 2. **Download the Sheet.** Read `config/drive.json` for `sheet_id`. With the Google Drive connector,
    call `download_file_content(fileId=<sheet_id>, exportMimeType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet")`
-   and decode the base64 content to `run/sheet.xlsx`.
+   The connector saves the file and tells you its path (or, on some versions, returns base64 content).
+   Copy that file to `run/sheet.xlsx` (or decode the base64 into it).
 
 3. **Fetch career sites and news feeds.**
    `python -m jobscan fetch --sheet run/sheet.xlsx --out run`

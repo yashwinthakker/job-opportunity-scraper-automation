@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import re
 from dataclasses import dataclass
 from urllib.parse import parse_qs, urlparse
 
@@ -37,12 +38,20 @@ def detect_ats(url: str) -> AtsRef | None:
             slug = parse_qs(parsed.query).get("for", [""])[0]
             return AtsRef(kind, slug) if slug else None
         return AtsRef(kind, segments[0]) if segments else None
+    workday = re.match(r"^(?P<tenant>[^.]+)\.wd\d+\.myworkdayjobs\.com$", host)
+    if workday:
+        if segments and re.fullmatch(r"[a-z]{2}-[A-Z]{2}", segments[0]):
+            segments = segments[1:]
+        if segments:
+            return AtsRef("workday", workday["tenant"], host=host, site=segments[0])
     return None
 
 
 def fetch_ats(ref: AtsRef, company: str, http) -> list[Job]:
-    from jobscan.ats import simple
+    from jobscan.ats import simple, workday
 
+    if ref.kind == "workday":
+        return workday.fetch_workday(ref, company, http)[0]
     fetcher = simple.FETCHERS.get(ref.kind)
     if fetcher is None:
         raise ValueError(f"unknown ATS kind: {ref.kind}")

@@ -1,0 +1,6 @@
+[
+  {"id": "abc-1", "text": "Strategy & Operations Manager", "categories": {"location": "London", "team": "Ops"},
+   "hostedUrl": "https://jobs.lever.co/acme/abc-1", "createdAt": 1766000000000},
+  {"id": "abc-2", "text": "Engineer", "categories": {"location": "Berlin"},
+   "hostedUrl": "https://jobs.lever.co/acme/abc-2", "createdAt": 1765000000000}
+]

@@ -1,0 +1,6 @@
+{"jobs": [
+  {"id": 4001, "title": "Chief of Staff", "location": {"name": "London, UK"},
+   "absolute_url": "https://job-boards.greenhouse.io/acme/jobs/4001", "updated_at": "2026-12-18T10:00:00-05:00"},
+  {"id": 4002, "title": "Account Executive", "location": {"name": "New York, NY"},
+   "absolute_url": "https://job-boards.greenhouse.io/acme/jobs/4002", "updated_at": "2026-12-17T10:00:00-05:00"}
+], "meta": {"total": 2}}

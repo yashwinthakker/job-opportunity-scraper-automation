@@ -1,0 +1,9 @@
+{"apiVersion": "1", "jobs": [
+  {"id": "a1", "title": "Founder's Associate", "location": "London", "jobUrl": "https://jobs.ashbyhq.com/acme/a1",
+   "publishedAt": "2026-12-10T09:00:00.000+00:00", "isListed": true,
+   "compensation": {"compensationTierSummary": "£90K – £110K"}},
+  {"id": "a2", "title": "Hidden Role", "location": "London", "jobUrl": "https://jobs.ashbyhq.com/acme/a2",
+   "publishedAt": "2026-12-11T09:00:00.000+00:00", "isListed": false},
+  {"id": "a3", "title": "BizOps Lead", "location": "Bengaluru", "jobUrl": "https://jobs.ashbyhq.com/acme/a3",
+   "publishedAt": "2026-12-12T09:00:00.000+00:00"}
+]}

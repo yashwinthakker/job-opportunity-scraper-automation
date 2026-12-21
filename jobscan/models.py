@@ -73,3 +73,46 @@ class RunHealth:
             feeds_read=d.get("feeds_read", 0),
             truncated=list(d.get("truncated", [])),
         )
+
+
+@dataclass(frozen=True)
+class Company:
+    name: str
+    careers_url: str
+    track: str
+    geography: str
+    priority: int
+    active: bool
+
+
+@dataclass
+class SheetConfig:
+    companies: list[Company]
+    roles: list[str]
+    never: list[str]
+    known_links: set[str]
+    known_keys: set[str]
+
+
+TRACKS = ("operator", "investing", "consulting", "other")
+CVS = ("Kernel", "Davidson Kempner", "")
+
+
+@dataclass(frozen=True)
+class JudgedJob:
+    job: Job
+    region: str
+    fit_score: int
+    track: str
+    cv: str
+    reason: str
+    pay: str
+    visa_tag: str = ""
+
+    @property
+    def bucket(self) -> str:
+        if self.fit_score >= 7:
+            return "strong"
+        if self.fit_score >= 5:
+            return "possible"
+        return "misfit"
